@@ -1,0 +1,19 @@
+{
+ "app": {
+  "StaiDisco": {
+   "versione": "1.0.1",
+   "note": {
+    "it": "Miglioramenti e correzioni.",
+    "en": "Improvements and fixes."
+   },
+   "pacchetto": {
+    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiDisco-1.0.1/StaiDisco-1.0.1.zip",
+    "sha256": "bd5d615f317d8065034a03a243b46f6715b8eeec4fee1a8d22c49c83d638c843",
+    "byte": 834654
+   }
+  }
+ },
+ "revocati": [],
+ "quando": "2026-11-26 09:13",
+ "firma": "4be23f8c878ce6bb2784d8f1ec4dd5655e8831f355455ce58ffe0a40a612656da6c77271400cfdc6bdb2cf3ab1f93de7e7d81c4f019996e0e58805a18ab22606"
+}
