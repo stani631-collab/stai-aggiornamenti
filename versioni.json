@@ -13,19 +13,19 @@
    }
   },
   "StaiKaraoke": {
-   "versione": "1.0.1",
+   "versione": "1.0.2",
    "note": {
-    "it": "Autotune Naturale piu' preciso e senza effetto robot. Nuovo tasto Cantante in cuffia (anche tasto G). La traccia voce per Correggi si salva sempre.",
-    "en": "Autotune Naturale piu' preciso e senza effetto robot. Nuovo tasto Cantante in cuffia (anche tasto G). La traccia voce per Correggi si salva sempre."
+    "it": "Tasto Cantante: gli avvisi ora spariscono da soli. Nuove istruzioni: karaoke vero o base fatta con l'AI.",
+    "en": "Tasto Cantante: gli avvisi ora spariscono da soli. Nuove istruzioni: karaoke vero o base fatta con l'AI."
    },
    "pacchetto": {
-    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiKaraoke-1.0.1/StaiKaraoke-1.0.1.zip",
-    "sha256": "6e7f32b09daf0543dee9d20641cb17f1e7a368c3f12971122f6354ad9a758d23",
-    "byte": 6911927
+    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiKaraoke-1.0.2/StaiKaraoke-1.0.2.zip",
+    "sha256": "a3c7ce2499c876b4f5482673c98415c322428eeda33ea074d6b40516b83906c2",
+    "byte": 6912547
    }
   }
  },
  "revocati": [],
- "quando": "2026-12-04 22:21",
- "firma": "e28af66e44f2a047e371f7762285cde6946e1c8c50a523f63d85de48154be73456f39518766d9c0f141cf98fb9552ca27d44cf5889901401fc5849ea9921040c"
+ "quando": "2026-12-04 23:41",
+ "firma": "2a4aaacfec12ee5a4ec77ce3734a558bff27945d8dc6bf717e774839bd93ec6aa545e8c8df4340fded05c83fb9cc372fdc726eefbd9c05f348eea63f9697270b"
 }
