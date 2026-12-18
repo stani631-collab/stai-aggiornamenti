@@ -25,19 +25,19 @@
    }
   },
   "StaiAurora": {
-   "versione": "1.0.1",
+   "versione": "1.0.2",
    "note": {
-    "it": "Corretto l'errore No module named numpy. Cervello piu' bravo sui PC con scheda video grande.",
-    "en": "Corretto l'errore No module named numpy. Cervello piu' bravo sui PC con scheda video grande."
+    "it": "Viso di nuovo al centro nella foto vera. Se mancano dei pezzi (webcam, orecchie) Aurora chiede se scaricarli.",
+    "en": "Viso di nuovo al centro nella foto vera. Se mancano dei pezzi (webcam, orecchie) Aurora chiede se scaricarli."
    },
    "pacchetto": {
-    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiAurora-1.0.1/StaiAurora-1.0.1.zip",
-    "sha256": "952cf969c6aa6e2453c3af8309697702bde1dcdd9192d6da54a9017b3459418f",
-    "byte": 1124072
+    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiAurora-1.0.2/StaiAurora-1.0.2.zip",
+    "sha256": "39466a0451667d5b7900a51c548e69901c4f36ed6aad5aca758c41d9d55d7758",
+    "byte": 1127030
    }
   }
  },
  "revocati": [],
- "quando": "2026-12-18 21:24",
- "firma": "6b8b73944b2989ff243b84bf0a58b31d71c0811be4e8442f220a667fccb1702d411042940bd8395904eb8b466426fd1d67e13dc12a07f8c24eafa769010df103"
+ "quando": "2026-12-18 21:46",
+ "firma": "79bda08d6ee00e4db725a69640d398ae79d664de89edc2253b65d1310744039acf41721f111dcb01e2141486c2e73e70867a964cd4bbf346ec45be1080a7a700"
 }
