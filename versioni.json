@@ -25,19 +25,19 @@
    }
   },
   "StaiAurora": {
-   "versione": "1.0.2",
+   "versione": "1.0.3",
    "note": {
-    "it": "Viso di nuovo al centro nella foto vera. Se mancano dei pezzi (webcam, orecchie) Aurora chiede se scaricarli.",
-    "en": "Viso di nuovo al centro nella foto vera. Se mancano dei pezzi (webcam, orecchie) Aurora chiede se scaricarli."
+    "it": "Nel Pannello di controllo puoi scrivere come ti chiami: Aurora usera' quel nome.",
+    "en": "Nel Pannello di controllo puoi scrivere come ti chiami: Aurora usera' quel nome."
    },
    "pacchetto": {
-    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiAurora-1.0.2/StaiAurora-1.0.2.zip",
-    "sha256": "39466a0451667d5b7900a51c548e69901c4f36ed6aad5aca758c41d9d55d7758",
-    "byte": 1127030
+    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiAurora-1.0.3/StaiAurora-1.0.3.zip",
+    "sha256": "f15f0d102a60a33dda2a6aad23550232ac3a07be998dc8df9f63171c379d49ec",
+    "byte": 1128444
    }
   }
  },
  "revocati": [],
- "quando": "2026-12-18 21:46",
- "firma": "79bda08d6ee00e4db725a69640d398ae79d664de89edc2253b65d1310744039acf41721f111dcb01e2141486c2e73e70867a964cd4bbf346ec45be1080a7a700"
+ "quando": "2026-12-18 22:31",
+ "firma": "552e9a8f572db9d8e852ef8e0172310681dbf78c8a19add9f6e1d59f2be3fae532913cf7e37e701dcf4cd4a4e70be60754307f5d892c7c79ecc16341edbe5205"
 }
