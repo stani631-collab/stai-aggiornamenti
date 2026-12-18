@@ -23,9 +23,21 @@
     "sha256": "a3c7ce2499c876b4f5482673c98415c322428eeda33ea074d6b40516b83906c2",
     "byte": 6912547
    }
+  },
+  "StaiAurora": {
+   "versione": "1.0.1",
+   "note": {
+    "it": "Corretto l'errore No module named numpy. Cervello piu' bravo sui PC con scheda video grande.",
+    "en": "Corretto l'errore No module named numpy. Cervello piu' bravo sui PC con scheda video grande."
+   },
+   "pacchetto": {
+    "url": "https://github.com/stani631-collab/stai-aggiornamenti/releases/download/StaiAurora-1.0.1/StaiAurora-1.0.1.zip",
+    "sha256": "952cf969c6aa6e2453c3af8309697702bde1dcdd9192d6da54a9017b3459418f",
+    "byte": 1124072
+   }
   }
  },
  "revocati": [],
- "quando": "2026-12-04 23:41",
- "firma": "2a4aaacfec12ee5a4ec77ce3734a558bff27945d8dc6bf717e774839bd93ec6aa545e8c8df4340fded05c83fb9cc372fdc726eefbd9c05f348eea63f9697270b"
+ "quando": "2026-12-18 21:24",
+ "firma": "6b8b73944b2989ff243b84bf0a58b31d71c0811be4e8442f220a667fccb1702d411042940bd8395904eb8b466426fd1d67e13dc12a07f8c24eafa769010df103"
 }
